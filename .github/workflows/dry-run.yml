@@ -18,7 +18,7 @@ jobs:
           - 4416:4416
     steps:
       - uses: actions/checkout@v4
-      - name: Unzip project (any zip name, never breaks on rename)
+      - name: Unzip project (any zip name)
         run: |
           mkdir -p state
           cp state/pipeline_state.json /tmp/state_backup.json 2>/dev/null || true
@@ -30,8 +30,8 @@ jobs:
           mkdir -p state
           cp /tmp/state_backup.json state/pipeline_state.json 2>/dev/null || true
           ls -la
-          test -f main.py && test -f requirements.txt || { echo "main.py/requirements.txt nahi mila, zip upload karo"; exit 1; }
-      - name: Wait PO token provider (fail = skip, break nahi)
+          test -f main.py && test -f requirements.txt || { echo "main.py nahi mila, zip upload karo"; exit 1; }
+      - name: Wait PO token provider
         run: for i in $(seq 1 15); do curl -sf http://localhost:4416/ping && break || sleep 2; done; echo "pot check done"
       - uses: actions/setup-python@v5
         with:
