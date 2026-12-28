@@ -1,19 +1,17 @@
 {
-  "last_format": "Versus A vs B",
-  "last_topic": "mace wind charge slam",
+  "last_format": "Story",
+  "last_topic": "Doors figure heartbeat minigame",
   "recent_topics": [
-    "Doors figure heartbeat minigame",
-    "water bucket ravine clutch",
-    "shockwave endgame rotate",
-    "Tower of Hell wrap jump",
-    "mace wind charge slam"
+    "Doors figure heartbeat minigame"
   ],
   "lane_counts": {
-    "Roblox": 2,
-    "Minecraft": 2,
-    "Fortnite": 1,
+    "Roblox": 1,
+    "Minecraft": 0,
+    "Fortnite": 0,
     "Facts": 0
   },
-  "total_planned": 5,
-  "used_links": []
+  "total_planned": 1,
+  "used_links": [
+    "https://www.dailymotion.com/video/x9x1ejq"
+  ]
 }
