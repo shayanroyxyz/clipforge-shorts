@@ -1,19 +1,21 @@
 {
-  "last_format": "Fact/Secret",
-  "last_topic": "water bucket ravine clutch",
+  "last_format": "Challenge/Guess",
+  "last_topic": "shockwave endgame rotate",
   "recent_topics": [
     "Doors figure heartbeat minigame",
-    "water bucket ravine clutch"
+    "water bucket ravine clutch",
+    "shockwave endgame rotate"
   ],
   "lane_counts": {
     "Roblox": 1,
     "Minecraft": 1,
-    "Fortnite": 0,
+    "Fortnite": 1,
     "Facts": 0
   },
-  "total_planned": 2,
+  "total_planned": 3,
   "used_links": [
     "https://www.dailymotion.com/video/x9x1ejq",
-    "https://www.dailymotion.com/video/x843r0y"
+    "https://www.dailymotion.com/video/x843r0y",
+    "https://www.dailymotion.com/video/x8x0pr0"
   ]
 }
